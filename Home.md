@@ -1,7 +1,7 @@
 # Welcome to the Veebilehe-projekt wiki!
-# Estonian:
+## # Estonian:
 Siia tuleb kõikide veidrate olukordade/programmeerimisvigade dokumentatsioon.
 
-# English:
+## # English:
 
 This is where all of the bugs/quirks will be documented.
