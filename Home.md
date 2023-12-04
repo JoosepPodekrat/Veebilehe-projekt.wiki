@@ -12,6 +12,7 @@ Joosep Podekrat - Wiki ja informatsioon - Assembly
 
 ##  English:
 The main objective of this website is to give a brief overview of the programming languages that the authors personally find interesting.
+
 The team: 
 
 Kardo Märs - Design and testing
